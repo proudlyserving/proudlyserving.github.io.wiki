@@ -16,11 +16,11 @@ Welcome to the [Proudly Serving](https://proudlyservingbook.com) wiki. This serv
   * Intake form  
   * Contributor communications
 
-## **Style guide** {#style-guide}
+## **Style guide**
 
 * [Editorial and brand](https://proudlyservingbook.com/style/)  
 * [Chapter template](https://docs.google.com/document/d/16oS3naY8zCbcjr2QoJ6JvOk8YeJPsQ0ZENFec8gMshQ/edit?usp=sharing)
 
-## **Manuscript** {#manuscript}
+## **Manuscript**
 
 * [Google Doc](https://docs.google.com/document/d/1rruJsEF8-E3qTVCv0Giw2mK43HcNS4d7233rgGk9wjw/edit?usp=sharing)
