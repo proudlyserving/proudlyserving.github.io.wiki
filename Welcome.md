@@ -5,5 +5,3 @@ Welcome to the [Proudly Serving](https://proudlyservingbook.com) wiki. This serv
 * [Accessibility](https://proudlyservingbook.com/accessibility/)  
 * [Colophon](https://proudlyservingbook.com/colophon/)  
 * [License](https://proudlyservingbook.com/license/)
-
-More coming soon!
