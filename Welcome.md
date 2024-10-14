@@ -6,7 +6,7 @@ Welcome to the [Proudly Serving](https://proudlyservingbook.com) wiki. This serv
 * [Colophon](https://proudlyservingbook.com/colophon/)  
 * [License](https://proudlyservingbook.com/license/)
 
-## **Communications** {#communications}
+## **Communications**
 
 * Slack   
   * \#ops channel for maintainers  
