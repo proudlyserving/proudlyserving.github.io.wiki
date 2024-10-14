@@ -1,5 +1,3 @@
-# **Welcome** {#welcome}
-
 Welcome to the [Proudly Serving](https://proudlyservingbook.com) wiki. This serves as documentation for how we work.
 
 * [Website](https://proudlyservingbook.com)  
