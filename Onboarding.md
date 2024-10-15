@@ -8,9 +8,9 @@
 * [Editorial process checklist](https://github.com/proudlyserving/proudlyserving.github.io/issues/new?assignees=echaschneider%2C+lukefretwell%2C+rebeccawoodbury&labels=content&projects=&template=new-chapter.md&title=Chapter%3A+%5BTITLE%5D)  
 * [Team agreement](https://proudlyservingbook.com/team-agreement/)
 
-## **Email templates** {#email-templates}
+## **Email templates**
 
-### **Welcome contributors** {#welcome-contributors}
+### **Welcome contributors**
 
 Thanks for your interest in becoming a [Proudly Serving](https://proudlyservingbook.com/) contributor\!
 
@@ -29,7 +29,7 @@ Before we meet, here are two things you can do to get started:
 
 See you soon\!
 
-### **Kick-off follow-up** {#kick-off-follow-up}
+### **Kick-off follow-up**
 
 We’re excited to work with you on your chapter contribution\!
 
@@ -47,7 +47,7 @@ If you have any questions, just ask in the document or chapter Slack channel.
 
 Welcome\!
 
-### **Chapter status deadline nudge** {#chapter-status-deadline-nudge}
+### **Chapter status deadline nudge**
 
 Hi \[NAME\], ![👋][image1]
 
@@ -94,7 +94,7 @@ Thank you again for your chapter contribution\! If you aren’t already, please:
 * [Add yourself as a contributor on LinkedIn](https://www.linkedin.com/company/proudlyserving)  
 * [Subscribe to our newsletter for updates](https://proudlyservingbook.com/subscribe)
 
-### **Thank you** {#thank-you}
+### **Thank you**
 
 Thank you for writing \[TITLE\]. 
 
