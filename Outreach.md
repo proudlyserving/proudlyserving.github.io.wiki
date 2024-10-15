@@ -1,4 +1,4 @@
-## **Goals** {#goals}
+## **Goals**
 
 * Promote chapters.  
 * Recruit contributors for remaining chapters.  
@@ -35,7 +35,7 @@ Shared on socials here:
 
 #### **Substack/news post**
 
-##### **Request for Proudly Serving feedback: \[TITLE\]** {#request-for-proudly-serving-feedback:-[title]}
+##### **Request for Proudly Serving feedback: \[TITLE\]**
 
 \[DATE\] 
 
@@ -82,7 +82,7 @@ Shared on socials here:
 
 #### **Substack/news post**
 
-##### **New Proudly Serving chapter: \[TITLE\]** {#new-proudly-serving-chapter:-[title]}
+##### **New Proudly Serving chapter: \[TITLE\]**
 
 \[DATE\]
 
