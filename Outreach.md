@@ -61,7 +61,7 @@ A new @Proudly Serving chapter titled **'\[TITLE\]'** by \[@NAME\] has been publ
 
 \#DigitalGov \#Government
 
-#### **Twitter**
+#### **X/Twitter**
 
 A new @Proudly\_Serving chapter titled '\[CHAPTER TITLE\]' by @\[TWITTER HANDLE\] has been published\! 🎉
 
