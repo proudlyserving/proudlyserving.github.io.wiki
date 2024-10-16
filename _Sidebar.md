@@ -1,2 +1,8 @@
 - [Welcome](/proudlyserving/proudlyserving.github.io/wiki/Welcome)
 - [Roles](/proudlyserving/proudlyserving.github.io/wiki/Roles)
+- [Team agreement](/proudlyserving/proudlyserving.github.io/wiki/Team-agreement)
+- [Onboarding](/proudlyserving/proudlyserving.github.io/wiki/Onboarding)
+- [Outreach](/proudlyserving/proudlyserving.github.io/wiki/Outreach)
+- [Security](/proudlyserving/proudlyserving.github.io/wiki/Security)
+- [Connect](/proudlyserving/proudlyserving.github.io/wiki/Connect)
+- [Contact](/proudlyserving/proudlyserving.github.io/wiki/Contact)
