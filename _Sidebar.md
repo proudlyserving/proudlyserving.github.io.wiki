@@ -1,1 +1,1 @@
-- [Welcome](/welcome)
+- [Welcome](/proudlyserving/proudlyserving.github.io/wiki/Welcome)
