@@ -1,4 +1,4 @@
-Welcome to the [Proudly Serving](https://proudlyservingbook.com) wiki. This serves as documentation for how we work.
+Welcome to the [Proudly Serving](https://proudlyservingbook.com) documentation. This serves as guidance for how we work.
 
 * [Website](https://proudlyservingbook.com)  
 * [Colophon](https://proudlyservingbook.com/colophon/)  
