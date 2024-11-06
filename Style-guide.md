@@ -13,3 +13,6 @@
 * Font: [Public Sans](https://public-sans.digital.gov/) (created by the U.S. Government)
 * Cover image: [Laurel wreath](https://thenounproject.com/icon/laurel-585281/) by Jems Mayor from [Noun Project](https://thenounproject.com/browse/icons/term/laurel/)
 * Assets ([GitHub](https://github.com/proudlyserving/proudlyserving.github.io/tree/main/assets/brand) / [Figma](https://www.figma.com/file/YkxifLR0Tp05sLIfQGluHO/Proudly-Serving-(branding)?node-id=0%3A1&t=Ah56TlupUyCmOwdm-1) / [Canva](https://www.canva.com/))
+
+## **Chapters**
+* [Chapter template](https://docs.google.com/document/d/16oS3naY8zCbcjr2QoJ6JvOk8YeJPsQ0ZENFec8gMshQ/edit?usp=sharing)
