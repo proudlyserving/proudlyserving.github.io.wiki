@@ -1,4 +1,8 @@
 - [Welcome](/proudlyserving/proudlyserving.github.io/wiki/Welcome)
+- [Communications](/proudlyserving/proudlyserving.github.io/wiki/Communications)
+- [Style guide](/proudlyserving/proudlyserving.github.io/wiki/Style-guide)
+- [Accessibility](/proudlyserving/proudlyserving.github.io/wiki/Accessibility)
+- [Code of conduct](/proudlyserving/proudlyserving.github.io/wiki/Code-of-conduct)
 - [Roles](/proudlyserving/proudlyserving.github.io/wiki/Roles)
 - [Team agreement](/proudlyserving/proudlyserving.github.io/wiki/Team-agreement)
 - [Onboarding](/proudlyserving/proudlyserving.github.io/wiki/Onboarding)
