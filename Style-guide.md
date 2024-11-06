@@ -1,4 +1,4 @@
-### **Editorial**
+## **Editorial**
 * Write using [plain language](https://www.plainlanguage.gov/guidelines/)
 * Follow 18F’s [inclusive language](https://content-guide.18f.gov/our-style/inclusive-language/) style guide
 * Write for a non-technical audience.
@@ -8,7 +8,7 @@
 * Use descriptive links
 * Avoid using footnotes
 
-### **Brand**
+## **Brand**
 * Color: #3333A3
 * Font: [Public Sans](https://public-sans.digital.gov/) (created by the U.S. Government)
 * Cover image: [Laurel wreath](https://thenounproject.com/icon/laurel-585281/) by Jems Mayor from [Noun Project](https://thenounproject.com/browse/icons/term/laurel/)
