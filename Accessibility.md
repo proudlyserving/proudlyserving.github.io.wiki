@@ -4,3 +4,6 @@ Guided by Web Content Accessibility Guidelines (WCAG) standards, our objective i
 * Fully compliant with Section 508 and WCAG 2.0 Level AA.
 * Open and transparent about our process.
 * Attentive to community feedback surrounding usability of our website.
+
+## **Contact us**
+Please do not hesitate to [contact us](https://proudlyservingbook.com/contact/) us with feedback on our accessibility practices.
