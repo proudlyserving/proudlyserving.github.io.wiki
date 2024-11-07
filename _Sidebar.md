@@ -11,3 +11,4 @@
 - [Connect](/proudlyserving/proudlyserving.github.io/wiki/Connect)
 - [Contact](/proudlyserving/proudlyserving.github.io/wiki/Contact)
 - [License](/proudlyserving/proudlyserving.github.io/wiki/License)
+- [Colophon](/proudlyserving/proudlyserving.github.io/wiki/Colophon)
