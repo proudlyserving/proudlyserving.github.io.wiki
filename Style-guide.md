@@ -8,6 +8,15 @@
 * Use descriptive links
 * Avoid using footnotes
 
+------
+MG additions 2024-11-11
+
+Use 18F style guide generally and make exceptions as needed (https://guides.18f.gov/content-guide/our-style/)
+Following this guidance includes:
+* Oxford comma
+* Em dashes have a single pace on each side
+* All bullets start with capital letter
+
 ## **Brand**
 * Color: #3333A3
 * Font: [Public Sans](https://public-sans.digital.gov/) (created by the U.S. Government)
