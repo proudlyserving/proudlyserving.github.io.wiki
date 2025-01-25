@@ -19,6 +19,8 @@ Following this guidance includes:
 
 Question for the culture: Follow 18F on bullet terminal punctuation or not? If we don't, and go with unpunctuated bullets, this affects Checklist bullets
 
+1/2025: Yeah, need to finalize checklist format style with punctuation 
+
 ## **Brand**
 * Color: #3333A3
 * Font: [Public Sans](https://public-sans.digital.gov/) (created by the U.S. Government)
