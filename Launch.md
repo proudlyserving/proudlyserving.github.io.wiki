@@ -15,7 +15,8 @@
 
 ### **Organizations**
 
-* ELGL  
+* ELGL
+* Humans of Public Service
 * Institute for Local Government   
 * ICMA  
 * National League of Cities   
