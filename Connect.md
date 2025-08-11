@@ -1,6 +1,5 @@
 * [Website](https://proudlyservingbook.com)  
 * [Substack](https://proudlyserving.substack.com/)  
-* [Twitter](https://twitter.com/proudly_serving)  
 * [LinkedIn](https://www.linkedin.com/company/proudlyserving)  
 * [GitHub](https://github.com/proudlyserving/book)  
 * [Figma](https://www.figma.com/@proudlyserving)  
