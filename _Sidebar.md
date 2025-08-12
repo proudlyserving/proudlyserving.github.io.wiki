@@ -1,5 +1,6 @@
 - [Welcome](/proudlyserving/proudlyserving.github.io/wiki/Welcome)
 - [Communications](/proudlyserving/proudlyserving.github.io/wiki/Communications)
+- [Deck](/proudlyserving/proudlyserving.github.io/wiki/Deck)
 - [Style guide](/proudlyserving/proudlyserving.github.io/wiki/Style-guide)
 - [Accessibility](/proudlyserving/proudlyserving.github.io/wiki/Accessibility)
 - [Code of conduct](/proudlyserving/proudlyserving.github.io/wiki/Code-of-conduct)
